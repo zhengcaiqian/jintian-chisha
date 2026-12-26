@@ -30,6 +30,8 @@
 
 最省事的办法：把这个网页的链接发给你的 AI 助手，说“帮我装上这个 Skill，再照 `examples/README.md` 跑一遍示例”。
 
+给 AI 的提醒：用 `git clone` 取，或者用 Python 解压 ZIP。Mac 自带的 `unzip` 命令解不开中文文件名，装完会缺文件。
+
 自己装：
 
 1. 点页面上绿色的 Code，选 Download ZIP。下载后解压，找到直接装着 `SKILL.md` 的那一层文件夹，名字改成 `jintian-chisha`。
